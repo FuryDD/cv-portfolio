@@ -1,0 +1,158 @@
+.nav {
+  position: fixed;
+  width: 100vw;
+  box-shadow: 0 0 10px lightblue;
+}
+.nav-list {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2rem;
+  margin: 0 2rem;
+}
+.nav-list-item {
+  list-style: none;
+  font-weight: bold;
+  position: relative;
+  padding: 1.5rem 1rem;
+  cursor: pointer;
+  color: rgb(201, 76, 31);
+}
+.nav-list-item::after {
+  content: "";
+  width: 0;
+  height: 0.3rem;
+  border-radius: 0.2rem;
+  position: absolute;
+  left: 1rem;
+  bottom: 0.8rem;
+  background-color: lightblue;
+  transition: width 200ms ease-in;
+}
+.nav-list-item:hover::after, .nav-list-item:focus::after {
+  width: 80%;
+}
+.nav-list-item:hover ul, .nav-list-item:focus ul {
+  opacity: 1;
+  visibility: visible;
+}
+.nav-list-itemdrop {
+  position: absolute;
+  top: 4rem;
+  left: -1rem;
+  box-shadow: 0 0 10px rgb(2, 2, 25);
+  background-color: rgb(2, 2, 25);
+  border-radius: 0.2rem;
+  width: 12rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 200ms ease-in-out;
+  color: rgb(201, 76, 31);
+}
+.nav-list-itemdrop li {
+  list-style: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.2rem;
+  transition: background-color 200ms ease-in-out;
+}
+.nav-list-itemdrop li:hover, .nav-list-itemdrop li:focus {
+  background-color: rgb(20, 89, 112);
+}
+
+body {
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-image: url("../mutlimedija/footer-cijela-slika-body-3.jpg");
+  background-color: navy;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  border: 1px solid green;
+  height: 10vh;
+  width: 100vw;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.header-button {
+  width: 7em;
+  height: 3em;
+  border-radius: 15px;
+}
+
+.button-4 {
+  margin-right: 5em;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  width: 98vw;
+  height: 88vh;
+}
+
+.container {
+  width: 75%;
+  height: 80vh;
+  border: 1px solid red;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 5%;
+  border-radius: 15px;
+  color: antiquewhite;
+}
+
+.box {
+  border: 1px solid white;
+  flex-basis: 22.5%;
+  height: 80%;
+  border-radius: 15px;
+  padding: 0.5em;
+  display: flex;
+  justify-content: center;
+}
+
+.box-1 {
+  height: 40%;
+  flex-basis: 15%;
+}
+
+footer {
+  margin-top: 30%;
+  height: 10vh;
+  border: 1px solid salmon;
+  height: 40vh;
+  width: 100vw;
+  display: flex;
+}
+
+.footer-div {
+  flex-basis: 100%;
+  height: 100%;
+}
+
+.footer-img {
+  width: 100%;
+  height: 100%;
+}
+
+.table-1 {
+  background-color: aquamarine;
+}/*# sourceMappingURL=style.css.map */

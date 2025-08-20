@@ -6,15 +6,25 @@
     <meta name="author" content="Dino Đurić">
     <title>CV</title>
     
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
     
     <header>
-        <a href="/index.html"><button class="header-button button-1">Home</button></a>
-        <button class="header-button button-2">Portfolio</button>
-        <a href="/domene/projects.html"><button class="header-button button-3">Projects</button></a>
-        <a href="/domene/aboutMe.html"><button class="header-button button-4">About me</button></a>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-list-item">Home</li>
+                <li class="nav-list-item">Portfolio
+                    <ul class="nav-list-itemdrop">
+                        <li>Education and training</li>
+                        <li>Language skills</li>
+                        <li>Additional development</li>
+                    </ul>
+                </li>
+                <li class="nav-list-item">Projects</li>
+                <li class="nav-list-item">About me</li>
+            </ul>
+        </nav>
     </header>
     
     

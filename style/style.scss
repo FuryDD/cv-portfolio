@@ -1,16 +1,33 @@
+$radius: 0.2rem;
+$color1: lightblue;
+$textColor: rgb(201, 76, 31);
+$hoverColor: rgb(20, 89, 112);
+$dropDownBackground: rgb(2, 2, 25);
 
-
+@import "./navBar";
 
 body{
-    background-color: grey;
-    margin: 0px;
+    
+    box-sizing: border-box;
+    // margin: 0px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-image: url("mutlimedija/footer-cijela-slika-body-3.jpg");
+    background-image: url("../mutlimedija/footer-cijela-slika-body-3.jpg");
     background-color: navy;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    
 }
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
 
 header{
     border: 1px solid green;
@@ -72,9 +89,6 @@ main {
     
     
 }
-
-
-
 
 footer {
     margin-top: 30%;
