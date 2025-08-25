@@ -109,7 +109,7 @@ main {
 
 .container {
   width: 75%;
-  height: 80vh;
+  height: 100vh;
   border: 1px solid red;
   display: flex;
   justify-content: space-evenly;
@@ -127,12 +127,29 @@ main {
   border-radius: 15px;
   padding: 1em;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
+  align-items: flex-start;
 }
 
 .box-1 {
-  height: 40%;
   flex: 0 0 15%;
+  display: flex;
+  flex-direction: column;
+}
+.box-1 div {
+  border: 1px solid rgb(58.4112149533, 158.8785046729, 191.5887850467);
+  display: flex;
+  flex-direction: column;
+  height: 40%;
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 2em;
+}
+.box-1 div .miniTitle {
+  color: rgb(201, 76, 31);
+}
+.box-1 div .miniTitle p {
+  color: lightblue;
 }
 
 .boxContent > div {
@@ -180,8 +197,8 @@ main {
 .language-skills .language {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  margin: 0.2em;
+  justify-items: flex-start;
+  margin-bottom: 0.2em;
   border: 1px solid rgb(238.2974137931, 170.9482758621, 146.7025862069);
 }
 .language-skills .language .title {
@@ -227,6 +244,36 @@ main {
 }
 .skill-list ul li:nth-child(5), .skill-list li:nth-child(7) {
   margin-bottom: 1.5em;
+}
+.skill-list .even {
+  color: rgb(58.4112149533, 158.8785046729, 191.5887850467);
+}
+
+.adDev .time {
+  font-size: 0.5em;
+  font-style: italic;
+}
+.adDev a {
+  color: lightblue;
+  text-decoration: none;
+  font-size: 0.8em;
+}
+.adDev div {
+  display: flex;
+  flex-direction: column;
+  padding: 0.3em;
+}
+.adDev h3 {
+  color: rgb(201, 76, 31);
+  padding: 0.5em;
+  font-weight: bold;
+}
+.adDev p {
+  padding: 0.8em;
+  color: lightblue;
+}
+.adDev .hobbies {
+  font-size: 0.7em;
 }
 
 footer {

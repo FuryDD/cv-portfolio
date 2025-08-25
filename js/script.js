@@ -3,6 +3,7 @@ const box3Div = document.querySelector(".box-3");
 const box4Div = document.querySelector(".box-4");
 const porfolioButton1 = document.querySelector(".nav-drop-1");
 const porfolioButton2 = document.querySelector(".nav-drop-2");
+const porfolioButton3 = document.querySelector(".nav-drop-3");
 
 import {eduThirdColumn, 
         eduFirstColumn 
@@ -11,7 +12,9 @@ import {eduThirdColumn,
 import { skillsLanguages,
          skillsLanguagesCol2,
          skills
- } from "./skills.js";
+     } from "./skills.js";
+
+import { additionalDev, volunteeringAndHobbies } from "./additionalDev.js";
 
 
 function ispisTeksta(){
@@ -34,6 +37,7 @@ function updateText(area2,area3,area4){
         area2.innerHTML = "";
         area3.innerHTML = "";
         area4.innerHTML = "";
+        
     }
 };
 
@@ -55,19 +59,26 @@ porfolioButton2.addEventListener("click", function(){
     updateDivs();
     updateText(box2Div,box3Div,box4Div);
     
-
-
     getSkills(skills, box2Div);
-
-
-
 
     box4Div.appendChild(skillsLanguages);
     box3Div.appendChild(skillsLanguagesCol2);
     
 });
 
+porfolioButton3.addEventListener("click", function(){
 
+    updateDivs();
+    updateText(box2Div,box3Div,box4Div);
+    
+    box3Div.style.display = "none";
+
+    box2Div.appendChild(additionalDev);
+    box4Div.appendChild(volunteeringAndHobbies);
+    
+    
+    
+});
 
 
 
@@ -90,11 +101,18 @@ function getSkills(skills, targetDiv) {
 
     const ul = document.createElement("ul");
     
-     skills.forEach(skill => {
+     skills.forEach((skill,index) => {
+        
+    if(index %2 == 0) {
+        const li = document.createElement("li");
+        li.textContent = skill;
+        li.classList.add("even");
+        ul.appendChild(li);
+    } else {
         const li = document.createElement("li");
         li.textContent = skill;
         ul.appendChild(li);
-        
+    }
     
         
     });
