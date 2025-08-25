@@ -64,31 +64,165 @@ main {
     border: 1px solid red;
     display: flex;
     justify-content: space-evenly;
-    align-items: center;
+    align-items: stretch;
     margin-top: 5%;
     border-radius: 15px;
     color: antiquewhite;
+    gap:1em;
+    padding: 2em;
     
     
 }
 
 .box {
     border: 1px solid white;
-    flex-basis: 22.5%;
-    height: 80%;
+    flex: 1;
     border-radius: 15px;
-    padding: 0.5em;
+    padding: 1em;
     display: flex;
     justify-content: center;
     
 }
 
 .box-1{
+
     height: 40%;
-    flex-basis: 15%;
+    flex: 0 0 15%;
     
+ 
+}
+
+.boxContent > div {
+    margin: 0.5em;
+    justify-content: center;
+    border: 1px solid yellow;
+    font-size: 1.55em;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.title {
+    color: $textColor;
     
 }
+
+.institution {
+    font-style: italic;
+    font-size: 0.8em;
+
+    a {
+        color: $color1;
+    text-decoration: none;
+    }
+}
+
+.address {
+    font-size: 0.5em;
+}
+ 
+
+
+.language-skills {
+    
+    padding: 1em;
+    
+
+  h2, h3 {
+    color: $textColor;
+    margin-bottom: 0.5em;
+    
+    
+  }
+  p {
+    font-size: 0.7em;
+    color: $color1;
+    margin-bottom: 1em;
+    
+    
+  }
+  span.label {
+    color: darken($color1, 30%);
+  }
+
+  .language {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0.2em;
+    border: 1px solid lighten($textColor, 30%);
+    
+    
+
+    .title {
+      font-size: 1.5rem;
+      padding-bottom: 0.5em;
+      font-weight: bold;
+      margin-bottom: 0.2em;
+      color: $textColor;
+    }
+
+    p {
+      display: flex;
+      margin: 0.3em;
+      font-size: 0.65em;
+
+      .label {
+        font-weight: 500;
+        color: darken($color1, 30%);
+      }
+
+      .info {
+        font-weight: bold;
+        color: $color1;
+      }
+    }
+  }
+}
+
+.skill-list {
+   
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: $color1;
+    
+ 
+    &-title{
+        
+       color: $textColor;
+       
+        
+    }
+
+    ul {
+        margin: 0.5em;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+        font-size: 80%;
+        
+        
+ 
+     li {
+      list-style: square;
+         }
+    }
+
+   ul li:nth-child(5), li:nth-child(7) {
+    margin-bottom: 1.5em;
+   }
+
+//    ul li:nth-child(-n+5) {
+//     color: darken($color1, 10%);
+//    }
+}
+
+
+
+
 
 footer {
     margin-top: 30%;
@@ -114,3 +248,6 @@ footer {
 .table-1{
     background-color: aquamarine;
 }
+
+
+
