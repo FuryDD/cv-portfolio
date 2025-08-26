@@ -1,11 +1,15 @@
 $radius: 0.2rem;
 $color1: lightblue;
-$textColor: rgb(201, 76, 31);
+$textColor: #9EEFE5;
 $hoverColor: rgb(20, 89, 112);
-$ndColor: darken($color1, 30%);
+$ndColor: #9E4770;
+$color2: #FCA17D;
+$color3: #7692FF;
+$color4: #9EEFE5;
 $dropDownBackground: rgb(2, 2, 25);
 
 @import "./navBar";
+
 
 body{
     
@@ -28,6 +32,23 @@ body{
     padding: 0;
 }
 
+* {
+    font-family: "RobotoMono", monospace;
+}
+
+@font-face {
+  font-family: "RobotoMono";
+  src: url("../fonts/RobotoMono-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "RobotoMonoItalic";
+  src: url("../fonts/RobotoMono-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
 
 
 header{
@@ -104,7 +125,7 @@ main {
         margin-bottom: 2em;
         
         .miniTitle{
-            color: $textColor;
+            color: $ndColor;
 
             p {
                 color: $color1;
@@ -115,6 +136,19 @@ main {
 
     
  
+}
+
+.welcome-text {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    
+    h1 {
+        color: $ndColor;
+    }
+    p {
+        color: $color1;
+    }
 }
 
 
@@ -131,7 +165,7 @@ main {
 }
 
 .title {
-    color: $textColor;
+    color: $color2;
     
 }
 
@@ -150,14 +184,11 @@ main {
 }
  
 
-
 .language-skills {
-    
-    padding: 1em;
     
 
   h2, h3 {
-    color: $textColor;
+    color: $color2;
     margin-bottom: 0.5em;
     
     
@@ -187,7 +218,7 @@ main {
       padding-bottom: 0.5em;
       font-weight: bold;
       margin-bottom: 0.2em;
-      color: $textColor;
+      color: $color2;
     }
 
     p {
@@ -218,7 +249,7 @@ main {
  
     &-title{
         
-       color: $textColor;
+       color: $color2;
        
         
     }

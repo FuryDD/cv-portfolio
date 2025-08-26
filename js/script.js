@@ -1,12 +1,13 @@
+const box1Div = document.querySelector(".box-1");
 const box2Div = document.querySelector(".box-2");
 const box3Div = document.querySelector(".box-3");
 const box4Div = document.querySelector(".box-4");
 const porfolioButton1 = document.querySelector(".nav-drop-1");
 const porfolioButton2 = document.querySelector(".nav-drop-2");
 const porfolioButton3 = document.querySelector(".nav-drop-3");
+const homeButton = document.querySelector(".navHome");
 
-import {eduThirdColumn, 
-        eduFirstColumn 
+import { eduFirstColumn 
     } from "./education.js";
 
 import { skillsLanguages,
@@ -16,18 +17,22 @@ import { skillsLanguages,
 
 import { additionalDev, volunteeringAndHobbies } from "./additionalDev.js";
 
+import { welcomeDiv } from "./homePage.js";
 
-function ispisTeksta(){
-    const noviTekst = document.createElement("p");
-    noviTekst.innerText = "Niste dobrodosli ali eto nema veze";
+function loadHomePage() {
     updateText(box2Div,box3Div,box4Div);
+    updateDivs();
+    
+    box1Div.style.display = "none";
+    box2Div.style.display = "none";
     box4Div.style.display = "none";
-    console.log("Radim");
 
-
-
-    box2Div.appendChild(noviTekst);
+    box3Div.appendChild(welcomeDiv);
 };
+
+window.addEventListener("DOMContentLoaded", () => {
+    loadHomePage();
+});
 
 
 
@@ -40,6 +45,9 @@ function updateText(area2,area3,area4){
         
     }
 };
+
+
+homeButton.addEventListener("click", loadHomePage);
 
 
 porfolioButton1.addEventListener("click", function(){
@@ -83,7 +91,8 @@ porfolioButton3.addEventListener("click", function(){
 
 
 function updateDivs(){
-    if(box2Div.style.display === "none" || box3Div.style.display === "none" || box4Div.style.display === "none"){
+    if(box2Div.style.display === "none" || box3Div.style.display === "none" || box4Div.style.display === "none" || box1Div.style.display ==="none"){
+        box1Div.style.display = "flex";
         box2Div.style.display = "flex";
         box3Div.style.display = "flex";
         box4Div.style.display = "flex";

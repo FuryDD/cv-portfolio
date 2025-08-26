@@ -16,7 +16,7 @@
   position: relative;
   padding: 1.5rem 1rem;
   cursor: pointer;
-  color: rgb(201, 76, 31);
+  color: #FCA17D;
 }
 .nav-list-item::after {
   content: "";
@@ -51,7 +51,7 @@
   opacity: 0;
   visibility: hidden;
   transition: opacity 200ms ease-in-out;
-  color: rgb(201, 76, 31);
+  color: #FCA17D;
 }
 .nav-list-itemdrop li {
   list-style: none;
@@ -81,6 +81,22 @@ body {
   padding: 0;
 }
 
+* {
+  font-family: "RobotoMono", monospace;
+}
+
+@font-face {
+  font-family: "RobotoMono";
+  src: url("../fonts/RobotoMono-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "RobotoMonoItalic";
+  src: url("../fonts/RobotoMono-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
 header {
   border: 1px solid green;
   height: 10vh;
@@ -137,7 +153,7 @@ main {
   flex-direction: column;
 }
 .box-1 div {
-  border: 1px solid rgb(58.4112149533, 158.8785046729, 191.5887850467);
+  border: 1px solid #9E4770;
   display: flex;
   flex-direction: column;
   height: 40%;
@@ -146,9 +162,21 @@ main {
   margin-bottom: 2em;
 }
 .box-1 div .miniTitle {
-  color: rgb(201, 76, 31);
+  color: #9E4770;
 }
 .box-1 div .miniTitle p {
+  color: lightblue;
+}
+
+.welcome-text {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.welcome-text h1 {
+  color: #9E4770;
+}
+.welcome-text p {
   color: lightblue;
 }
 
@@ -163,7 +191,7 @@ main {
 }
 
 .title {
-  color: rgb(201, 76, 31);
+  color: #FCA17D;
 }
 
 .institution {
@@ -179,11 +207,8 @@ main {
   font-size: 0.5em;
 }
 
-.language-skills {
-  padding: 1em;
-}
 .language-skills h2, .language-skills h3 {
-  color: rgb(201, 76, 31);
+  color: #FCA17D;
   margin-bottom: 0.5em;
 }
 .language-skills p {
@@ -199,14 +224,14 @@ main {
   flex-direction: column;
   justify-items: flex-start;
   margin-bottom: 0.2em;
-  border: 1px solid rgb(238.2974137931, 170.9482758621, 146.7025862069);
+  border: 1px solid white;
 }
 .language-skills .language .title {
   font-size: 1.5rem;
   padding-bottom: 0.5em;
   font-weight: bold;
   margin-bottom: 0.2em;
-  color: rgb(201, 76, 31);
+  color: #FCA17D;
 }
 .language-skills .language p {
   display: flex;
@@ -229,7 +254,7 @@ main {
   color: lightblue;
 }
 .skill-list-title {
-  color: rgb(201, 76, 31);
+  color: #FCA17D;
 }
 .skill-list ul {
   margin: 0.5em;
@@ -246,7 +271,7 @@ main {
   margin-bottom: 1.5em;
 }
 .skill-list .even {
-  color: rgb(58.4112149533, 158.8785046729, 191.5887850467);
+  color: #9E4770;
 }
 
 .adDev .time {
@@ -264,7 +289,7 @@ main {
   padding: 0.3em;
 }
 .adDev h3 {
-  color: rgb(201, 76, 31);
+  color: #9EEFE5;
   padding: 0.5em;
   font-weight: bold;
 }
