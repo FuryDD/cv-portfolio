@@ -48,8 +48,6 @@ skillsLanguagesCol2.innerHTML =
         <p><span class="label">Spoken Production:</span> <span class="info">A1</span></p>
         <p><span class="label">Spoken Interaction:</span> <span class="info">A1</span></p>
     </div>
-
-
 `
 
 export const skills = [
@@ -69,9 +67,6 @@ export const skills = [
         "Arena Simulator",
         "ERP-Systems",
         "MS Office(MS Word,MS Powerpoint,MS Excel,MS)",
-        
-        
-        
-        
+     
         
 ];

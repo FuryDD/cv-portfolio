@@ -19,34 +19,6 @@ eduFirstColumn.innerHTML = `
         <p class="institution"><a href="https://www.algebra.hr/" target="_blank">Algebra-Bernays Sveučilište</a> [ 19/03/2025 – Current ] </p>
         <p class="address">Address: Osijek (Croatia)</p>
         `;
-export const eduSecoundColumn = document.createElement("p");
-eduSecoundColumn.innerHTML = 
-        `
-        ovo je neki random tekst u drugom stucpcu
-    
-        `;
-export const eduThirdColumn = document.createElement("p");
-eduThirdColumn.innerHTML = 
-        `
-        <h3>Naslov neki</h3>
-          <table class="table-1">
-            <tr>
-                <th>A</th>
-                <th>B</th>
-                <th>C</th>
-            </tr>
-            <tr>
-                <td>1</td>
-                <td>2</td>
-                <td>3</td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>5</td>
-                <td>6</td>
-            </tr>
-            
-        </table>
-        `;
+
 
 

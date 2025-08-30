@@ -1,0 +1,14 @@
+@use "./animations";
+@use "./variables";
+
+
+@mixin typingAnimation1($steps) {
+    border-right: 3px solid variables.$ndColor;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: 
+        typing 4.5s steps($steps),
+        cursor .5s step-end infinite alternate;
+    
+}
