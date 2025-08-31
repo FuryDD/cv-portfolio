@@ -8,5 +8,3 @@ welcomeDiv.innerHTML =
 
 
 `
-
-{/* <div id="lottie-container" style="width:300px; height:300px"></div> */}

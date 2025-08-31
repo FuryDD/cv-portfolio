@@ -33,6 +33,8 @@ export function updateText(area2,area3,area4){
           playFadeIn(box2Div);
           playFadeIn(box3Div);
           playFadeIn(box4Div);
+       
+        
       
  };
 
@@ -53,3 +55,4 @@ function playFadeIn(element) {
     },1);
    
 }
+

@@ -1,6 +1,7 @@
 const projectsButton = document.querySelector(".navProjects");
 const aboutMeButton = document.querySelector(".navAboutMe");
 const animatedText1 = document.querySelector(".animatedText-1");
+let rocketAnimation = null;
 
 
 import { box1Div,
@@ -28,6 +29,8 @@ import { welcomeDiv } from "./homePage.js";
 
 import { myDesc } from "./aboutMe.js";
 
+import { projectsText } from "./projects.js";
+
 // import lottie from "lottie-web";
 
 
@@ -45,13 +48,7 @@ function loadHomePage() {
 
     box3Div.appendChild(welcomeDiv);
 
-    // lottie.loadAnimation({
-    // container: document.getElementById("lottie-container"),
-    // renderer: "svg",
-    // loop: true,
-    // autoplay: true,
-    // path: "../mutlimedija/animation/rocketInSpace.json"
-    // });
+
 };
 
 window.addEventListener("DOMContentLoaded", () => {
@@ -90,8 +87,7 @@ porfolioButton2.addEventListener("click", function(){
     box4Div.appendChild(skillsLanguages);
     box3Div.appendChild(skillsLanguagesCol2);
 
-    // triggerAnimation(box3Div);
-    // triggerAnimation(box4Div);
+    
     
 });
 
@@ -108,10 +104,6 @@ porfolioButton3.addEventListener("click", function(){
     box4Div.appendChild(volunteeringAndHobbies);
 
  
-    // triggerAnimation(box1Div);
-    // triggerAnimation(box2Div);
-    // triggerAnimation(box4Div);
-    
     
 });
 
@@ -121,9 +113,31 @@ projectsButton.addEventListener("click", function(){
     
    box1Div.style.display = "none";
    box2Div.style.display = "none";
-   box3Div.style.display = "none";
 
-});
+   checkForLottie();
+   
+   box3Div.appendChild(projectsText);
+
+    const lottieContainer = document.getElementById("lottie-container");
+        lottieContainer.classList.remove("visible");
+
+    setTimeout(() => {
+
+        lottieContainer.classList.add("visible");
+
+        rocketAnimation = lottie.loadAnimation({
+        container: document.getElementById("lottie-container"),
+        renderer: "svg",
+        loop: true,
+        autoplay: true,
+        path: "../mutlimedija/animation/rocketInSpace.json"
+     });
+}, 4500);
+    
+});    
+    
+
+
 
 aboutMeButton.addEventListener("click", function(){
     updateText(box2Div,box3Div,box4Div);
@@ -177,63 +191,9 @@ animatedText1.addEventListener("animationend", (e) => {
     }
 });
 
-
-//  function triggerAnimation(element) {
-
-//     element.classList.remove("appear", "active");
-//      void element.offsetWidth;
-     
-//           element.classList.add("appear");
-//      requestAnimationFrame(() => {
-         
-//          element.classList.add("active");
-//      });
-
-
-//      setTimeout(() => {
-        
-//          element.classList.remove("appear","active");
-//      }, 1310);
-//  };
-
-// function triggerAnimation(element) {
-//   
-//   element.classList.remove("appear", "active");
-
-//   
-//   void element.offsetWidth;
-
-//   
-//   element.classList.add("appear", "active");
-
-//  
-//   element.addEventListener("transitionend", function handler(e) {
-//     if (e.propertyName === "opacity") {
-//       element.classList.remove("appear", "active");
-//       element.removeEventListener("transitionend", handler);
-//     }
-//   });
-// }
-
-
-// function showBox(box) {
-//     // prvo ga učini vidljivim
-//     box.classList.remove("hidden");
-//     box.classList.add("visible");
-
-//     // resetiraj animaciju
-//     box.classList.remove("active");
-//     void box.offsetWidth; // trik da se reflow odradi i animacija krene ispočetka
-
-//     // dodaj appear pa aktiviraj
-//     box.classList.add("appear");
-//     setTimeout(() => {
-//         box.classList.add("active");
-//     }, 1050);
-// }
-
-// function hideBox(box) {
-//     box.classList.remove("visible");
-//     box.classList.add("hidden");
-// }
-
+function checkForLottie() {
+    if (rocketAnimation) {
+            rocketAnimation.destroy();
+            rocketAnimation = null;
+            }
+};
