@@ -2,6 +2,7 @@ const projectsButton = document.querySelector(".navProjects");
 const aboutMeButton = document.querySelector(".navAboutMe");
 const animatedText1 = document.querySelector(".animatedText-1");
 let rocketAnimation = null;
+const myPhoto = document.querySelector(".photoMarker");
 
 
 import { box1Div,
@@ -13,7 +14,8 @@ import { box1Div,
          porfolioButton3,
          homeButton,
          updateText,
-         updateDivs
+         updateDivs,
+         profilePhoto
  } from "./common.js";
 
 import { eduFirstColumn } from "./education.js";
@@ -69,8 +71,7 @@ porfolioButton1.addEventListener("click", function(){
         box3Div.style.display = "none";
         box4Div.style.display = "none";
         
-        
-        
+        myPhoto.appendChild(profilePhoto);
         box2Div.appendChild(eduFirstColumn);
         
         
@@ -84,6 +85,7 @@ porfolioButton2.addEventListener("click", function(){
 
     getSkills(skills, box2Div);
 
+    myPhoto.appendChild(profilePhoto);
     box4Div.appendChild(skillsLanguages);
     box3Div.appendChild(skillsLanguagesCol2);
 
@@ -99,7 +101,7 @@ porfolioButton3.addEventListener("click", function(){
     
     box3Div.style.display = "none";
     
-
+    myPhoto.appendChild(profilePhoto);
     box2Div.appendChild(additionalDev);
     box4Div.appendChild(volunteeringAndHobbies);
 

@@ -6,6 +6,9 @@ export const porfolioButton1 = document.querySelector(".nav-drop-1");
 export const porfolioButton2 = document.querySelector(".nav-drop-2");
 export const porfolioButton3 = document.querySelector(".nav-drop-3");
 export const homeButton = document.querySelector(".navHome");
+export const profilePhoto = document.createElement("div");
+
+
 
 
 export function updateText(area2,area3,area4){
@@ -56,3 +59,4 @@ function playFadeIn(element) {
    
 }
 
+profilePhoto.innerHTML = `<img src="./mutlimedija/me.jpg" alt="personal photo">`;

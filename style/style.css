@@ -437,4 +437,9 @@ footer {
 
 #lottie-container.visible {
   opacity: 1;
+}
+
+.photoMarker img {
+  height: 400px;
+  width: 200px;
 }/*# sourceMappingURL=style.css.map */
